@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,7 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --ink: #0B1B33; --ink-70: #46556B; --ink-45: #7A8699;
+      --ink: #0B1B33; --ink-70: #46556B; --ink-45: #5C687B;
       --paper: #FBFAF6; --paper-2: #F3F1EA; --line: #E2DFD5; --line-strong: #CFCABA;
       --green: #0F6B4F; --white: #FFFFFF;
       --display: "Fraunces", Georgia, serif; --sans: "Inter", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -58,9 +58,16 @@
     .foot-links a:hover { color: var(--ink); }
     .foot-copy { font-family: var(--mono); font-size: 12px; color: var(--ink-45); }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      /* ---- accessibility ---- */
+    .skip { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: 12px 18px; z-index: 100; }
+    .skip:focus { left: 0; }
+    .doc-meta a { color: var(--green); }
+    a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to main content</a>
+
   <div class="utility">
     <div class="wrap">
       <span>Innovation Hub Studio Ltd · United Kingdom</span>
@@ -78,11 +85,11 @@
     <div class="wrap">
       <div class="doc-label">Legal</div>
       <h1>Privacy Policy</h1>
-      <p class="doc-meta">Last updated: 10 November 2026</p>
+      <p class="doc-meta">Last updated: 31 December 2026</p>
     </div>
   </header>
 
-  <main class="doc-body">
+  <main class="doc-body" id="main">
     <div class="wrap">
       <p>This Privacy Policy explains how Innovation Hub Studio Ltd ("we", "us", "our") collects, uses, and protects your personal data when you use the TaxLiteMTD mobile application and website (together, the "Service"). We are the data controller for the purposes of UK data protection law, including the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.</p>
 
@@ -96,9 +103,10 @@
       <h2>2. What data we collect</h2>
       <h3>Information you provide</h3>
       <ul>
-        <li>Your name and National Insurance number, used to identify you to HMRC</li>
+        <li>Your name, National Insurance number and, if you enter it, Unique Taxpayer Reference (UTR)</li>
         <li>Your HMRC self-employment business ID, which the app reads from HMRC when you connect</li>
-        <li>Income and expense records you enter</li>
+        <li>Income, expense, vehicle and business journey records you enter</li>
+        <li>Your answers about other types of income you have, kept on your device only</li>
         <li>Receipt images, if you choose to attach them</li>
       </ul>
       <h3>Information from connecting to HMRC</h3>
@@ -115,7 +123,8 @@
       </ul>
 
       <h2>3. Where your data is stored</h2>
-      <p>The records you enter, your profile and your HMRC access tokens are stored <strong>on your device</strong>. Access tokens are kept in the secure storage provided by iOS and Android. We do not keep a copy of your records on our servers. If you delete the app, this data is removed from your device. Use the export feature if you want to keep a copy.</p>
+      <p>The records you enter, your profile and your HMRC access tokens are stored <strong>on your device</strong>. Access tokens are kept in the secure storage provided by iOS and Android. We do not keep a copy of your records on our servers. If you delete the app, this data is removed from your device. Use the export or backup feature if you want to keep a copy.</p>
+      <p>A backup file or PDF is saved wherever you choose. It contains personal and financial information, so keep it somewhere safe. We do not receive it.</p>
 
       <h2>4. Your HMRC connection</h2>
       <p>When you connect your HMRC account, you sign in on HMRC's own website through their official OAuth 2.0 service. <strong>We never receive, see or store your Government Gateway user ID or password.</strong></p>
@@ -142,6 +151,8 @@
       </ul>
       <p>We do not sell your personal data, and we do not share it for advertising.</p>
 
+      <p>This website uses no cookies or analytics. It loads its fonts from Google Fonts, so Google receives the IP address of visitors.</p>
+
       <h2>8. How long we keep your data</h2>
       <p>Data on your device stays there until you delete it or remove the app. Subscription records held by RevenueCat, Apple and Google are kept in line with their policies and legal requirements for financial records. Our token server keeps nothing.</p>
 
@@ -166,11 +177,14 @@
     <div class="wrap">
       <div class="foot-links">
         <a href="/">Home</a>
+        <a href="/support">Support</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
+        <a href="/accessibility">Accessibility</a>
         <a href="mailto:contact@taxlitemtd.co.uk">Contact</a>
       </div>
-      <p class="foot-copy">© 2026 Innovation Hub Studio Ltd</p>
+      <!-- ADD THE REGISTERED OFFICE ADDRESS after the company number -->
+      <p class="foot-copy">© 2026 Innovation Hub Studio Ltd. Registered in England and Wales, company number 17030420.</p>
     </div>
   </footer>
 </body>
