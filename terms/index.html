@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,7 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --ink: #0B1B33; --ink-70: #46556B; --ink-45: #7A8699;
+      --ink: #0B1B33; --ink-70: #46556B; --ink-45: #5C687B;
       --paper: #FBFAF6; --paper-2: #F3F1EA; --line: #E2DFD5; --line-strong: #CFCABA;
       --green: #0F6B4F; --white: #FFFFFF;
       --display: "Fraunces", Georgia, serif; --sans: "Inter", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -57,9 +57,16 @@
     .foot-links a:hover { color: var(--ink); }
     .foot-copy { font-family: var(--mono); font-size: 12px; color: var(--ink-45); }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      /* ---- accessibility ---- */
+    .skip { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: 12px 18px; z-index: 100; }
+    .skip:focus { left: 0; }
+    .doc-meta a { color: var(--green); }
+    a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to main content</a>
+
   <div class="utility">
     <div class="wrap">
       <span>Innovation Hub Studio Ltd · United Kingdom</span>
@@ -77,11 +84,11 @@
     <div class="wrap">
       <div class="doc-label">Legal</div>
       <h1>Terms of Use</h1>
-      <p class="doc-meta">Last updated: 10 November 2026</p>
+      <p class="doc-meta">Last updated: 31 December 2026</p>
     </div>
   </header>
 
-  <main class="doc-body">
+  <main class="doc-body" id="main">
     <div class="wrap">
       <p>These Terms of Use ("Terms") govern your access to and use of the TaxLiteMTD mobile application and website (together, the "Service"), provided by Innovation Hub Studio Ltd ("we", "us", "our"). By using the Service, you agree to these Terms. If you do not agree, please do not use the Service.</p>
 
@@ -90,14 +97,15 @@
       </div>
 
       <h2>1. The Service</h2>
-      <p>TaxLiteMTD helps self-employed individuals (sole traders) record business income and expenses and send quarterly updates and a Final Declaration to HMRC under Making Tax Digital for Income Tax (MTD for ITSA). The Service supports self-employment income only. If you have other income to report, such as property, employment, dividends or savings interest, you will need other compatible software or HMRC's online services for it. Features may change as the Service develops.</p>
+      <p>TaxLiteMTD helps self-employed individuals (sole traders) record business income and expenses and send quarterly updates and a Final Declaration to HMRC under Making Tax Digital for Income Tax (MTD for ITSA). The Service supports self-employment income only. If you have other income to report, such as property, a partnership, employment, dividends or savings interest, you will need other compatible software or HMRC's online services for it. Features may change as the Service develops.</p>
 
       <h2>2. Eligibility</h2>
       <p>You must be at least 18 years old and managing your own tax affairs, or authorised to act, in order to use the Service.</p>
 
       <h2>3. Your responsibilities</h2>
       <ul>
-        <li>You are responsible for the accuracy and completeness of the figures you enter and submit</li>
+        <li>You are responsible for the accuracy and completeness of the figures you enter and submit, including the business use percentage of a vehicle</li>
+        <li>Your records are stored on your device only. You are responsible for keeping backups</li>
         <li>You must keep your device and account credentials secure</li>
         <li>You must use the Service in line with HMRC's requirements and applicable law</li>
         <li>You are responsible for meeting your own filing deadlines, even where the Service provides reminders</li>
@@ -112,7 +120,7 @@
       <h2>6. Subscriptions and payment</h2>
       <p>Recording income and expenses and exporting your records are free. Sending quarterly updates and the Final Declaration to HMRC requires an active subscription.</p>
       <ul>
-        <li>Plans: monthly (£7.99 per month) or yearly (£79.99 per year), including VAT. The price in the app at the time you subscribe applies.</li>
+        <li>Plans: monthly (£7.90 per month) or yearly (£79 per year), including VAT. The price in the app at the time you subscribe applies.</li>
         <li>New subscribers get a 2-month free trial. If you do not cancel at least 24 hours before the trial ends, the subscription starts and you are charged for the plan you chose.</li>
         <li>Subscriptions renew automatically at the end of each period unless cancelled at least 24 hours before the period ends.</li>
         <li>Payment is taken by Apple (App Store) or Google (Google Play). You can manage or cancel your subscription in your App Store or Google Play account settings. Deleting the app does not cancel it.</li>
@@ -147,11 +155,14 @@
     <div class="wrap">
       <div class="foot-links">
         <a href="/">Home</a>
+        <a href="/support">Support</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
+        <a href="/accessibility">Accessibility</a>
         <a href="mailto:contact@taxlitemtd.co.uk">Contact</a>
       </div>
-      <p class="foot-copy">© 2026 Innovation Hub Studio Ltd</p>
+      <!-- ADD THE REGISTERED OFFICE ADDRESS after the company number -->
+      <p class="foot-copy">© 2026 Innovation Hub Studio Ltd. Registered in England and Wales, company number 17030420.</p>
     </div>
   </footer>
 </body>
