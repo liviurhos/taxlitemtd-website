@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accessibility statement - TaxLiteMTD</title>
+  <meta name="description" content="How accessible the TaxLiteMTD app and website are, and how to report a problem." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://taxlitemtd.co.uk/accessibility" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #0B1B33; --ink-70: #46556B; --ink-45: #5C687B;
+      --paper: #FBFAF6; --paper-2: #F3F1EA; --line: #E2DFD5; --line-strong: #CFCABA;
+      --green: #0F6B4F; --white: #FFFFFF;
+      --display: "Fraunces", Georgia, serif; --sans: "Inter", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.65; -webkit-font-smoothing: antialiased; font-size: 16px; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; }
+
+    .utility { background: var(--ink); color: var(--paper); font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em; padding: 8px 0; }
+    .utility .wrap { max-width: 1080px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .utility .right { color: #9FB0C4; }
+
+    nav { position: sticky; top: 0; z-index: 50; background: rgba(251,250,246,0.88); backdrop-filter: saturate(120%) blur(6px); border-bottom: 1px solid var(--line); }
+    nav .wrap { max-width: 1080px; display: flex; justify-content: space-between; align-items: center; height: 66px; }
+    .brand { font-family: var(--display); font-weight: 600; font-size: 21px; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); }
+    .brand span { color: var(--green); }
+    .back { font-family: var(--mono); font-size: 13px; color: var(--ink-70); text-decoration: none; }
+    .back:hover { color: var(--ink); }
+
+    .doc-head { padding: 64px 0 40px; border-bottom: 1px solid var(--line); }
+    .doc-label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); font-weight: 600; margin-bottom: 16px; }
+    .doc-head h1 { font-family: var(--display); font-weight: 600; font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.02em; line-height: 1.08; margin-bottom: 18px; }
+    .doc-meta { font-family: var(--mono); font-size: 13px; color: var(--ink-45); }
+
+    .doc-body { padding: 48px 0 72px; }
+    .doc-body h2 { font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: -0.01em; margin: 40px 0 12px; }
+    .doc-body h2:first-child { margin-top: 0; }
+    .doc-body p { color: var(--ink-70); margin-bottom: 14px; }
+    .doc-body ul { margin: 0 0 14px 0; padding-left: 0; list-style: none; }
+    .doc-body li { color: var(--ink-70); padding: 5px 0 5px 22px; position: relative; }
+    .doc-body li::before { content: "-"; position: absolute; left: 0; color: var(--green); font-family: var(--mono); }
+    .doc-body a { color: var(--green); }
+    .doc-body strong { color: var(--ink); }
+    .callout { background: var(--white); border: 1px solid var(--line-strong); border-radius: 0; padding: 20px 22px; margin: 20px 0; }
+    .callout p { margin: 0; font-size: 14.5px; }
+
+    footer { padding: 40px 0; background: var(--paper); border-top: 1px solid var(--line); }
+    footer .wrap { max-width: 1080px; }
+    .foot-links { display: flex; gap: 28px; flex-wrap: wrap; margin-bottom: 14px; }
+    .foot-links a { font-size: 14px; color: var(--ink-70); text-decoration: none; }
+    .foot-links a:hover { color: var(--ink); }
+    .foot-copy { font-family: var(--mono); font-size: 12px; color: var(--ink-45); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      /* ---- accessibility ---- */
+    .skip { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: 12px 18px; z-index: 100; }
+    .skip:focus { left: 0; }
+    .doc-meta a { color: var(--green); }
+    a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <div class="utility">
+    <div class="wrap">
+      <span>Innovation Hub Studio Ltd · United Kingdom</span>
+      <span class="right">Accessibility</span>
+    </div>
+  </div>
+  <nav>
+    <div class="wrap">
+      <a href="/" class="brand">TaxLite<span>MTD</span></a>
+      <a href="/" class="back">← Back to site</a>
+    </div>
+  </nav>
+
+  <header class="doc-head">
+    <div class="wrap">
+      <div class="doc-label">Accessibility</div>
+      <h1>Accessibility statement</h1>
+      <p class="doc-meta">Last updated: 31 December 2026</p>
+    </div>
+  </header>
+
+  <main class="doc-body" id="main">
+    <div class="wrap">
+      <p>This statement covers the TaxLiteMTD app for iPhone and Android and the website taxlitemtd.co.uk, both run by Innovation Hub Studio Ltd. We want as many people as possible to be able to use them.</p>
+
+      <h2>How accessible they are</h2>
+      <p>Our aim is to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA. <strong>We have not yet finished checking the app against them</strong>, so we do not claim that it meets them. We will update this page with what we find.</p>
+      <p>What we know so far:</p>
+      <ul>
+        <li>Each amount is shown as text, and statuses such as "Sent" and "Overdue" are written in words, not shown by colour alone</li>
+        <li>Some buttons and form fields may not have a clear name in a screen reader</li>
+        <li>Some screens may not adapt well to the largest text sizes</li>
+        <li>PDF exports are not tagged for screen readers</li>
+      </ul>
+
+      <h2>Tell us about a problem</h2>
+      <p>If something is hard to use, or you need information from this website in another format, email <a href="mailto:contact@taxlitemtd.co.uk">contact@taxlitemtd.co.uk</a>. Tell us what you were trying to do and any assistive technology you use.</p>
+
+      <h2>How we prepared this statement</h2>
+      <p>This statement was prepared on 31 December 2026 from our own knowledge of the app and website. They have not been tested by an independent organisation.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-links">
+        <a href="/">Home</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+        <a href="/accessibility">Accessibility</a>
+        <a href="mailto:contact@taxlitemtd.co.uk">Contact</a>
+      </div>
+      <!-- ADD THE REGISTERED OFFICE ADDRESS after the company number -->
+      <p class="foot-copy">© 2026 Innovation Hub Studio Ltd. Registered in England and Wales, company number 17030420.</p>
+    </div>
+  </footer>
+</body>
+</html>

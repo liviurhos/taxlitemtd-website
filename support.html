@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support - TaxLiteMTD</title>
+  <meta name="description" content="Help with TaxLiteMTD: connecting to HMRC, sending updates, backups and subscriptions." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://taxlitemtd.co.uk/support" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #0B1B33; --ink-70: #46556B; --ink-45: #5C687B;
+      --paper: #FBFAF6; --paper-2: #F3F1EA; --line: #E2DFD5; --line-strong: #CFCABA;
+      --green: #0F6B4F; --white: #FFFFFF;
+      --display: "Fraunces", Georgia, serif; --sans: "Inter", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.65; -webkit-font-smoothing: antialiased; font-size: 16px; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; }
+
+    .utility { background: var(--ink); color: var(--paper); font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em; padding: 8px 0; }
+    .utility .wrap { max-width: 1080px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .utility .right { color: #9FB0C4; }
+
+    nav { position: sticky; top: 0; z-index: 50; background: rgba(251,250,246,0.88); backdrop-filter: saturate(120%) blur(6px); border-bottom: 1px solid var(--line); }
+    nav .wrap { max-width: 1080px; display: flex; justify-content: space-between; align-items: center; height: 66px; }
+    .brand { font-family: var(--display); font-weight: 600; font-size: 21px; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); }
+    .brand span { color: var(--green); }
+    .back { font-family: var(--mono); font-size: 13px; color: var(--ink-70); text-decoration: none; }
+    .back:hover { color: var(--ink); }
+
+    .doc-head { padding: 64px 0 40px; border-bottom: 1px solid var(--line); }
+    .doc-label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); font-weight: 600; margin-bottom: 16px; }
+    .doc-head h1 { font-family: var(--display); font-weight: 600; font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.02em; line-height: 1.08; margin-bottom: 18px; }
+    .doc-meta { font-family: var(--mono); font-size: 13px; color: var(--ink-45); }
+
+    .doc-body { padding: 48px 0 72px; }
+    .doc-body h2 { font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: -0.01em; margin: 40px 0 12px; }
+    .doc-body h2:first-child { margin-top: 0; }
+    .doc-body p { color: var(--ink-70); margin-bottom: 14px; }
+    .doc-body ul { margin: 0 0 14px 0; padding-left: 0; list-style: none; }
+    .doc-body li { color: var(--ink-70); padding: 5px 0 5px 22px; position: relative; }
+    .doc-body li::before { content: "-"; position: absolute; left: 0; color: var(--green); font-family: var(--mono); }
+    .doc-body a { color: var(--green); }
+    .doc-body strong { color: var(--ink); }
+    .callout { background: var(--white); border: 1px solid var(--line-strong); border-radius: 0; padding: 20px 22px; margin: 20px 0; }
+    .callout p { margin: 0; font-size: 14.5px; }
+
+    footer { padding: 40px 0; background: var(--paper); border-top: 1px solid var(--line); }
+    footer .wrap { max-width: 1080px; }
+    .foot-links { display: flex; gap: 28px; flex-wrap: wrap; margin-bottom: 14px; }
+    .foot-links a { font-size: 14px; color: var(--ink-70); text-decoration: none; }
+    .foot-links a:hover { color: var(--ink); }
+    .foot-copy { font-family: var(--mono); font-size: 12px; color: var(--ink-45); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      /* ---- accessibility ---- */
+    .skip { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: 12px 18px; z-index: 100; }
+    .skip:focus { left: 0; }
+    .doc-meta a { color: var(--green); }
+    a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <div class="utility">
+    <div class="wrap">
+      <span>Innovation Hub Studio Ltd · United Kingdom</span>
+      <span class="right">Support</span>
+    </div>
+  </div>
+  <nav>
+    <div class="wrap">
+      <a href="/" class="brand">TaxLite<span>MTD</span></a>
+      <a href="/" class="back">← Back to site</a>
+    </div>
+  </nav>
+
+  <header class="doc-head">
+    <div class="wrap">
+      <div class="doc-label">Support</div>
+      <h1>Support</h1>
+      <p class="doc-meta">Email: <a href="mailto:contact@taxlitemtd.co.uk">contact@taxlitemtd.co.uk</a></p>
+    </div>
+  </header>
+
+  <main class="doc-body" id="main">
+    <div class="wrap">
+      <p>Email <a href="mailto:contact@taxlitemtd.co.uk">contact@taxlitemtd.co.uk</a> and tell us which phone you have and what you were doing. A screenshot helps. <strong>Please do not send your National Insurance number, your HMRC sign-in details or a backup file.</strong> We never need them.</p>
+
+      <h2>I cannot connect to HMRC</h2>
+      <ul>
+        <li>Use the Government Gateway account for your own Self Assessment, not a company or agent account.</li>
+        <li>Check that you have signed up for Making Tax Digital for Income Tax. Registering for Self Assessment is not enough. <a href="https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax">Check on GOV.UK</a>.</li>
+        <li>In the app, open Settings and check that your National Insurance number is correct.</li>
+        <li>HMRC may be having problems. See <a href="https://www.gov.uk/government/publications/use-software-to-send-income-tax-updates-service-availability-and-issues">service availability on GOV.UK</a>.</li>
+      </ul>
+
+      <h2>I sent an update with a mistake</h2>
+      <p>Correct the record in the app, then open Filing. The latest quarter you sent shows a button to send it again. Updates add up from the start of the tax year, so sending the latest one corrects the earlier ones too.</p>
+
+      <h2>I am changing or have lost my phone</h2>
+      <p>Your records are only on your phone. Before you change phone, open Settings, save a backup, and restore it on the new one. If the phone is lost and there is no backup, we cannot recover your records, because we never have a copy. HMRC still has the updates you already sent.</p>
+
+      <h2>How do I cancel my subscription?</h2>
+      <p>On iPhone, open the Settings app, tap your name, then Subscriptions. On Android, open Google Play, tap your profile picture, then Payments and subscriptions. Deleting the app does not cancel the subscription. Refunds are handled by Apple or Google.</p>
+
+      <h2>How do I delete my data?</h2>
+      <p>Delete the app and the records on your phone are removed. You can also remove TaxLiteMTD's access from your HMRC online account. Updates you have sent stay with HMRC.</p>
+
+      <h2>Can you tell me if an expense is allowed?</h2>
+      <p>No, we cannot give tax advice. HMRC explains <a href="https://www.gov.uk/expenses-if-youre-self-employed">expenses if you are self-employed</a>, or you can ask an accountant.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-links">
+        <a href="/">Home</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+        <a href="/accessibility">Accessibility</a>
+        <a href="mailto:contact@taxlitemtd.co.uk">Contact</a>
+      </div>
+      <!-- ADD THE REGISTERED OFFICE ADDRESS after the company number -->
+      <p class="foot-copy">© 2026 Innovation Hub Studio Ltd. Registered in England and Wales, company number 17030420.</p>
+    </div>
+  </footer>
+</body>
+</html>
